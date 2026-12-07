@@ -1,4 +1,7 @@
-# Cloud Engineering 101
+<h1>Cloud Engineering 101 <a href="https://aws.amazon.com/free/" title="Explore the AWS Free Tier"><img src="docs/assets/aws-logo-contrast.svg" alt="Explore the AWS Free Tier" width="72" style="vertical-align: middle; margin-left: 8px;" /></a></h1>
+
+> [!NOTE]
+> **Ready-to-use learner template:** This repository is designed to be copied with GitHub's **Use this template** button. It includes the curriculum, starter project, tests, check-in template, and calendar. No setup script is required.
 
 ## A beginner-friendly AWS study project
 
@@ -196,3 +199,38 @@ If you are studying cloud computing and wondering what to expect from an AWS int
 The project is complete when you can build it from a clean checkout, explain its request and identity paths, show automated checks, recover from a seeded failure, explain its cost and security choices, and reproduce the setup from code.
 
 Keep the work in small commits. A daily check-in commit can be as simple as `study: complete module 01 activity`. Record decisions and unfinished items in [`notes/`](notes/).
+
+## Continue after this challenge
+
+When you finish this 90-day challenge, continue with AWS's official learning and certification path. The challenge gives you practical foundations; the next step is structured exam preparation and certification.
+
+<table>
+  <tr>
+    <td><strong>1. Learn</strong></td>
+    <td><a href="https://aws.amazon.com/training/learn-about/cloud-practitioner/">AWS Cloud Practitioner learning path</a></td>
+    <td>Build foundational AWS knowledge and prepare for the entry-level certification.</td>
+  </tr>
+  <tr>
+    <td><strong>2. Certify</strong></td>
+    <td>
+      <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/">AWS Certified Cloud Practitioner</a><br>
+      <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/"><img src="https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/certification/approved/images/certification-badges/clf-badge-resized.af6428258905cc1838aa186fb6c543c3a026694c.png" alt="AWS Certified Cloud Practitioner badge" width="96"></a>
+    </td>
+    <td>Validate your understanding of AWS cloud concepts, services, security, billing, and support.</td>
+  </tr>
+  <tr>
+    <td><strong>3. Extend</strong></td>
+    <td>
+      <a href="https://aws.amazon.com/certification/certified-ai-practitioner/">AWS Certified AI Practitioner</a><br>
+      <a href="https://aws.amazon.com/certification/certified-ai-practitioner/"><img src="https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/certification/approved/images/certification-badges/aif-badge-resized.cdc2da1ba5c67a42174066a8783f07de9b103537.png" alt="AWS Certified AI Practitioner badge" width="96"></a>
+    </td>
+    <td>Build on your cloud foundation with responsible AI, generative AI, and machine-learning concepts.</td>
+  </tr>
+  <tr>
+    <td><strong>4. Apply</strong></td>
+    <td><a href="https://www.linkedin.com/help/linkedin/answer/a507663">Add your certification badge to LinkedIn</a></td>
+    <td>Use the <a href="https://atoz.amazon/en-us/jobs/teams/amazon-web-services/internships#jobs-search">official AWS jobs and internships search</a> to find cloud roles that match your projects, skills, and experience.</td>
+  </tr>
+</table>
+
+The badge helps show verified learning on your profile. When applying, also include your working project, GitHub repository, practical evidence, and a short explanation of what you built and operated.
