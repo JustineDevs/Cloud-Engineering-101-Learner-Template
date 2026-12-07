@@ -163,23 +163,9 @@ Use AI in stages. During the first month, ask for definitions, questions, and fe
 - AWS Well-Architected Framework
 - Floci for local AWS-shaped experiments
 
-## Current baseline
+## Learner progress
 
-The related roadmap tabs currently show the following progress:
-
-| Roadmap | Progress |
-|---|---:|
-| AWS | 0/116 |
-| Cloud Computing | 0/118 |
-| DevOps | 0/139 |
-| Docker | 0/57 |
-| Kubernetes | 0/67 |
-| Terraform | 0/110 |
-| Python | 0/87 |
-| Shell/Bash | 0/174 |
-| System Design | 0/147 |
-| Data Structures and Algorithms | 5/107 |
-| LeetCode | 3/142 |
+Each learner starts with their own progress. Record roadmap progress in the new repository after using GitHub's template button; the shared template intentionally contains no personal progress.
 
 ## When you are finished
 
